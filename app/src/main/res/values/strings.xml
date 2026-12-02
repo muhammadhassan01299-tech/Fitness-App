@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">BELC Fitness</string>
+    <string name="brand_tagline">Your Health. Your Discipline. Your Transformation.</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_fitness">Fitness</string>
+    <string name="nav_nutrition">Nutrition</string>
+    <string name="nav_journal">Journal</string>
+    <string name="nav_profile">Profile</string>
+    <string name="offline_badge">Local-First Offline</string>
+    <string name="wellness_disclaimer">BELC Fitness supports personal wellness and habit-building. Calculations are estimates for guidance only and do not diagnose, treat, or replace qualified medical advice.</string>
+    <string name="estimated_label">Estimated</string>
+    <string name="cd_belc_emblem">BELC Fitness emblem</string>
+</resources>

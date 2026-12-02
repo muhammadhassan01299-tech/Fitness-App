@@ -1,0 +1,6 @@
+{
+  "name": "BELC Fitness",
+  "description": "Local-first native Android fitness, nutrition, hydration, habit, and wellness companion with a dark liquid-glass UI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
